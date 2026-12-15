@@ -1,0 +1,12 @@
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+
+# Created by the notebook
+submission.csv
+
+# System files
+desktop.ini
+.DS_Store
