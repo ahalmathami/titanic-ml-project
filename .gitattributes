@@ -1,0 +1,2 @@
+# The notebook is written in Python, so show it as Python on GitHub
+*.ipynb linguist-language=Python
